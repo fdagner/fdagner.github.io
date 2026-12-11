@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lizenz: CC0 1.0 Universal (Public Domain) – https://creativecommons.org/publicdomain/zero/1.0/ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770" role="img" aria-labelledby="title-gut">
+  <title id="title-gut">Gut gemacht!</title>
+  <defs>
+    <radialGradient id="ball-q3" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb23d"></stop>
+      <stop offset="0.5" stop-color="#ff9112"></stop>
+      <stop offset="1" stop-color="#e46f00"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffae3f"></stop>
+      <stop offset="1" stop-color="#f58a12"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q3" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7a3d12"></stop>
+      <stop offset="0.6" stop-color="#3b1a07"></stop>
+      <stop offset="1" stop-color="#1a0902"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5d57" stop-opacity="0.75"></stop>
+      <stop offset="1" stop-color="#ff5d57" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q3">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q3)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q3)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.22" filter="url(#blur-q3)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b2f0a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 306 Q440 290 472 320"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q3)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge -->
+  <ellipse cx="448" cy="414" rx="50" ry="56" fill="#ffffff"></ellipse>
+  <ellipse cx="442" cy="423" rx="33" ry="37" fill="url(#iris-q3)"></ellipse>
+  <circle cx="431" cy="404" r="10" fill="#ffffff"></circle>
+  <circle cx="461" cy="441" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q3)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q3)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#5a1a06"></path>
+  <g clip-path="url(#mouthClip-q3)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#dd7408" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q3)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q3)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q3)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q3)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q3)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q3)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.3"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#2e8b2a">Gut gemacht!</text>
+    <text x="392" y="910" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#5cbf36">Gut gemacht!</text>
+  </g>
+</svg>

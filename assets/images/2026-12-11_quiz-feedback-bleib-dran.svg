@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lizenz: CC0 1.0 Universal (Public Domain) – https://creativecommons.org/publicdomain/zero/1.0/ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 205 724 770" role="img" aria-labelledby="title-bleib-dran">
+  <title id="title-bleib-dran">Bleib dran</title>
+  <defs>
+    <radialGradient id="ball-q2" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#9fd2ff"></stop>
+      <stop offset="0.5" stop-color="#47a0f2"></stop>
+      <stop offset="1" stop-color="#2169c0"></stop>
+    </radialGradient>
+    <radialGradient id="iris-q2" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#4a5a6e"></stop>
+      <stop offset="0.6" stop-color="#1c2836"></stop>
+      <stop offset="1" stop-color="#090d14"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q2)">
+  </ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q2)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)"
+    fill="#ffffff" opacity="0.25" filter="url(#blur-q2)"></ellipse>
+
+  <!-- Augenbrauen (waagrecht, neutral) -->
+  <g fill="none" stroke="#12385f" stroke-width="10" stroke-linecap="round">
+    <path d="M218 350 Q250 338 286 342"></path>
+    <path d="M410 318 Q444 306 478 320"></path>
+  </g>
+
+  <!-- Linkes Auge, Blick geradeaus -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="270" cy="436" rx="33" ry="37" fill="url(#iris-q2)"></ellipse>
+  <circle cx="259" cy="420" r="10" fill="#ffffff"></circle>
+  <circle cx="289" cy="454" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge, Blick geradeaus -->
+  <ellipse cx="448" cy="414" rx="50" ry="56" fill="#ffffff"></ellipse>
+  <ellipse cx="446" cy="418" rx="33" ry="37" fill="url(#iris-q2)"></ellipse>
+  <circle cx="435" cy="402" r="10" fill="#ffffff"></circle>
+  <circle cx="465" cy="436" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Neutraler Mund: gerader Strich -->
+  <path d="M312 540 Q368 546 424 526" fill="none" stroke="#12385f"
+    stroke-width="12" stroke-linecap="round"></path>
+
+  <!-- Text -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif"
+    font-size="132" font-weight="900" text-anchor="middle">
+    <text x="348" y="920" textLength="600" lengthAdjust="spacingAndGlyphs"
+      fill="#1d5fa8">Bleib dran</text>
+  </g>
+</svg>

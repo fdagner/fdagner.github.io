@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lizenz: CC0 1.0 Universal (Public Domain) – https://creativecommons.org/publicdomain/zero/1.0/ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770" role="img" aria-labelledby="title-super">
+  <title id="title-super">Super!</title>
+  <defs>
+    <radialGradient id="ball-q1" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb3d6"></stop>
+      <stop offset="0.5" stop-color="#ff62ab"></stop>
+      <stop offset="1" stop-color="#d93a85"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa6d0"></stop>
+      <stop offset="1" stop-color="#ee5aa0"></stop>
+    </linearGradient>
+    <radialGradient id="cheek-q1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff3d6e" stop-opacity="0.6"></stop>
+      <stop offset="1" stop-color="#ff3d6e" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q1">
+      <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q1)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q1)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.28" filter="url(#blur-q1)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b1f48" stroke-width="10" stroke-linecap="round">
+    <path d="M214 352 Q243 312 282 318"></path>
+    <path d="M404 304 Q440 286 478 312"></path>
+  </g>
+
+  <!-- Glückliche Augen -->
+  <g fill="none" stroke="#4a1233" stroke-width="12" stroke-linecap="round">
+    <path d="M216 442 Q268 392 320 442"></path>
+    <path d="M398 426 Q448 376 498 426"></path>
+  </g>
+
+  <!-- Wangen -->
+  <ellipse cx="214" cy="510" rx="42" ry="29" fill="url(#cheek-q1)"></ellipse>
+  <ellipse cx="514" cy="470" rx="42" ry="29" fill="url(#cheek-q1)"></ellipse>
+
+  <!-- Mund (großes Grinsen) -->
+  <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z" fill="#5a1236"></path>
+  <g clip-path="url(#mouthClip-q1)">
+    <ellipse cx="368" cy="578" rx="58" ry="34" fill="#ff7a8a"></ellipse>
+    <path d="M300 488 Q366 522 436 480 L436 506 Q366 546 300 514 Z" fill="#ffffff"></path>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#c2307a" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q1)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q1)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q1)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q1)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q1)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q1)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#e09000">Super!</text>
+    <text x="392" y="910" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#ffc90e">Super!</text>
+  </g>
+</svg>

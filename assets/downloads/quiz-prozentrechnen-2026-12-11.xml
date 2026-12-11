@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="shortanswer">
+    <name>
+      <text>7.1-07#R261211205450001meinBwR-Berechnen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ein Smartphone kostet 400,00 €. Der Händler gibt 25 % Rabatt. Berechne den Rabattbetrag.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Rechenweg</strong></p>
+    <strong>Gegeben:</strong> G = 400,00 €, p = 25 %<br>
+    <strong>Gesucht:</strong> Prozentwert W<br><br>
+    <strong>Dreisatz:</strong><br>
+    <table class="dreisatz">
+      <tr><td>400,00 €</td><td>≙</td><td>100 %</td></tr>
+      <tr><td><strong>W </strong></td><td>≙</td><td>25 %</td></tr>
+    </table>
+    <strong>Überkreuz:</strong> W × 100 = 400,00 × 25<br>
+    W = 400,00 × 25 ÷ 100 = <strong>100,00 €</strong>
+  ]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>100,00 €</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Super!</title>
+  <defs>
+    <radialGradient id="ball-q1" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb3d6"></stop>
+      <stop offset="0.5" stop-color="#ff62ab"></stop>
+      <stop offset="1" stop-color="#d93a85"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa6d0"></stop>
+      <stop offset="1" stop-color="#ee5aa0"></stop>
+    </linearGradient>
+    <radialGradient id="cheek-q1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff3d6e" stop-opacity="0.6"></stop>
+      <stop offset="1" stop-color="#ff3d6e" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q1">
+      <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q1)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q1)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.28" filter="url(#blur-q1)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b1f48" stroke-width="10" stroke-linecap="round">
+    <path d="M214 352 Q243 312 282 318"></path>
+    <path d="M404 304 Q440 286 478 312"></path>
+  </g>
+
+  <!-- Glückliche Augen -->
+  <g fill="none" stroke="#4a1233" stroke-width="12" stroke-linecap="round">
+    <path d="M216 442 Q268 392 320 442"></path>
+    <path d="M398 426 Q448 376 498 426"></path>
+  </g>
+
+  <!-- Wangen -->
+  <ellipse cx="214" cy="510" rx="42" ry="29" fill="url(#cheek-q1)"></ellipse>
+  <ellipse cx="514" cy="470" rx="42" ry="29" fill="url(#cheek-q1)"></ellipse>
+
+  <!-- Mund (großes Grinsen) -->
+  <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z" fill="#5a1236"></path>
+  <g clip-path="url(#mouthClip-q1)">
+    <ellipse cx="368" cy="578" rx="58" ry="34" fill="#ff7a8a"></ellipse>
+    <path d="M300 488 Q366 522 436 480 L436 506 Q366 546 300 514 Z" fill="#ffffff"></path>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#c2307a" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q1)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q1)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q1)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q1)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q1)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q1)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#e09000">Super!</text>
+    <text x="392" y="910" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#ffc90e">Super!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>100 €</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Super!</title>
+  <defs>
+    <radialGradient id="ball-q1" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb3d6"></stop>
+      <stop offset="0.5" stop-color="#ff62ab"></stop>
+      <stop offset="1" stop-color="#d93a85"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa6d0"></stop>
+      <stop offset="1" stop-color="#ee5aa0"></stop>
+    </linearGradient>
+    <radialGradient id="cheek-q1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff3d6e" stop-opacity="0.6"></stop>
+      <stop offset="1" stop-color="#ff3d6e" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q1">
+      <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q1)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q1)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.28" filter="url(#blur-q1)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b1f48" stroke-width="10" stroke-linecap="round">
+    <path d="M214 352 Q243 312 282 318"></path>
+    <path d="M404 304 Q440 286 478 312"></path>
+  </g>
+
+  <!-- Glückliche Augen -->
+  <g fill="none" stroke="#4a1233" stroke-width="12" stroke-linecap="round">
+    <path d="M216 442 Q268 392 320 442"></path>
+    <path d="M398 426 Q448 376 498 426"></path>
+  </g>
+
+  <!-- Wangen -->
+  <ellipse cx="214" cy="510" rx="42" ry="29" fill="url(#cheek-q1)"></ellipse>
+  <ellipse cx="514" cy="470" rx="42" ry="29" fill="url(#cheek-q1)"></ellipse>
+
+  <!-- Mund (großes Grinsen) -->
+  <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z" fill="#5a1236"></path>
+  <g clip-path="url(#mouthClip-q1)">
+    <ellipse cx="368" cy="578" rx="58" ry="34" fill="#ff7a8a"></ellipse>
+    <path d="M300 488 Q366 522 436 480 L436 506 Q366 546 300 514 Z" fill="#ffffff"></path>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#c2307a" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q1)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q1)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q1)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q1)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q1)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q1)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#e09000">Super!</text>
+    <text x="392" y="910" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#ffc90e">Super!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Leider falsch!</strong></div>]]></text>
+    </hint>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Immer noch nicht richtig!</strong></div>]]></text>
+    </hint>
+  </question>
+
+  <question type="shortanswer">
+    <name>
+      <text>7.1-07#R261211205450002meinBwR-Berechnen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Familie Müller hat beim Wocheneinkauf 25 % gespart. Die Ersparnis beträgt 20,00 €. Berechne den ursprünglichen Einkaufspreis.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Rechenweg</strong></p>
+    <strong>Gegeben:</strong> W = 20,00 €, p = 25 %<br>
+    <strong>Gesucht:</strong> Grundwert G<br><br>
+    <strong>Dreisatz:</strong><br>
+    <table class="dreisatz">
+      <tr><td><strong>G </strong></td><td>≙</td><td>100 %</td></tr>
+      <tr><td>20,00 €</td><td>≙</td><td>25 %</td></tr>
+    </table>
+    <strong>Überkreuz:</strong> G × 25 = 20,00 × 100<br>
+    G = 20,00 × 100 ÷ 25 = <strong>80,00 €</strong>
+  ]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>80,00 €</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Super!</title>
+  <defs>
+    <radialGradient id="ball-q2" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb3d6"></stop>
+      <stop offset="0.5" stop-color="#ff62ab"></stop>
+      <stop offset="1" stop-color="#d93a85"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa6d0"></stop>
+      <stop offset="1" stop-color="#ee5aa0"></stop>
+    </linearGradient>
+    <radialGradient id="cheek-q2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff3d6e" stop-opacity="0.6"></stop>
+      <stop offset="1" stop-color="#ff3d6e" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q2">
+      <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q2)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q2)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.28" filter="url(#blur-q2)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b1f48" stroke-width="10" stroke-linecap="round">
+    <path d="M214 352 Q243 312 282 318"></path>
+    <path d="M404 304 Q440 286 478 312"></path>
+  </g>
+
+  <!-- Glückliche Augen -->
+  <g fill="none" stroke="#4a1233" stroke-width="12" stroke-linecap="round">
+    <path d="M216 442 Q268 392 320 442"></path>
+    <path d="M398 426 Q448 376 498 426"></path>
+  </g>
+
+  <!-- Wangen -->
+  <ellipse cx="214" cy="510" rx="42" ry="29" fill="url(#cheek-q2)"></ellipse>
+  <ellipse cx="514" cy="470" rx="42" ry="29" fill="url(#cheek-q2)"></ellipse>
+
+  <!-- Mund (großes Grinsen) -->
+  <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z" fill="#5a1236"></path>
+  <g clip-path="url(#mouthClip-q2)">
+    <ellipse cx="368" cy="578" rx="58" ry="34" fill="#ff7a8a"></ellipse>
+    <path d="M300 488 Q366 522 436 480 L436 506 Q366 546 300 514 Z" fill="#ffffff"></path>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#c2307a" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q2)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q2)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q2)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q2)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q2)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q2)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#e09000">Super!</text>
+    <text x="392" y="910" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#ffc90e">Super!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>80 €</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Super!</title>
+  <defs>
+    <radialGradient id="ball-q2" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb3d6"></stop>
+      <stop offset="0.5" stop-color="#ff62ab"></stop>
+      <stop offset="1" stop-color="#d93a85"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa6d0"></stop>
+      <stop offset="1" stop-color="#ee5aa0"></stop>
+    </linearGradient>
+    <radialGradient id="cheek-q2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff3d6e" stop-opacity="0.6"></stop>
+      <stop offset="1" stop-color="#ff3d6e" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q2">
+      <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q2)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q2)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.28" filter="url(#blur-q2)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b1f48" stroke-width="10" stroke-linecap="round">
+    <path d="M214 352 Q243 312 282 318"></path>
+    <path d="M404 304 Q440 286 478 312"></path>
+  </g>
+
+  <!-- Glückliche Augen -->
+  <g fill="none" stroke="#4a1233" stroke-width="12" stroke-linecap="round">
+    <path d="M216 442 Q268 392 320 442"></path>
+    <path d="M398 426 Q448 376 498 426"></path>
+  </g>
+
+  <!-- Wangen -->
+  <ellipse cx="214" cy="510" rx="42" ry="29" fill="url(#cheek-q2)"></ellipse>
+  <ellipse cx="514" cy="470" rx="42" ry="29" fill="url(#cheek-q2)"></ellipse>
+
+  <!-- Mund (großes Grinsen) -->
+  <path d="M290 490 Q366 535 442 478 Q438 566 366 580 Q298 568 290 490 Z" fill="#5a1236"></path>
+  <g clip-path="url(#mouthClip-q2)">
+    <ellipse cx="368" cy="578" rx="58" ry="34" fill="#ff7a8a"></ellipse>
+    <path d="M300 488 Q366 522 436 480 L436 506 Q366 546 300 514 Z" fill="#ffffff"></path>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#c2307a" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q2)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q2)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q2)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q2)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q2)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q2)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#e09000">Super!</text>
+    <text x="392" y="910" textLength="430" lengthAdjust="spacingAndGlyphs" fill="#ffc90e">Super!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Leider falsch!</strong></div>]]></text>
+    </hint>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Immer noch nicht richtig!</strong></div>]]></text>
+    </hint>
+  </question>
+
+  <question type="shortanswer">
+    <name>
+      <text>7.1-07#R261211205450003meinBwR-Berechnen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ein Akku hat eine Kapazität von 6 000 mAh. Nach dem Laden sind 1 500 mAh geladen. Berechne den Ladestand in Prozent.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Rechenweg</strong></p>
+    <strong>Gegeben:</strong> G = 6 000 mAh, W = 1 500 mAh<br>
+    <strong>Gesucht:</strong> Prozentsatz p<br><br>
+    <strong>Dreisatz:</strong><br>
+    <table class="dreisatz">
+      <tr><td>6 000 mAh</td><td>≙</td><td>100 %</td></tr>
+      <tr><td>1 500 mAh</td><td>≙</td><td><strong>p </strong></td></tr>
+    </table>
+    <strong>Überkreuz:</strong> p × 6 000 = 1 500 × 100<br>
+    p = 1 500 × 100 ÷ 6 000 = <strong>25 %</strong>
+  ]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25,00 %</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Gut gemacht!</title>
+  <defs>
+    <radialGradient id="ball-q3" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb23d"></stop>
+      <stop offset="0.5" stop-color="#ff9112"></stop>
+      <stop offset="1" stop-color="#e46f00"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffae3f"></stop>
+      <stop offset="1" stop-color="#f58a12"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q3" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7a3d12"></stop>
+      <stop offset="0.6" stop-color="#3b1a07"></stop>
+      <stop offset="1" stop-color="#1a0902"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5d57" stop-opacity="0.75"></stop>
+      <stop offset="1" stop-color="#ff5d57" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q3">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q3)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q3)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.22" filter="url(#blur-q3)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b2f0a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 306 Q440 290 472 320"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q3)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge -->
+  <ellipse cx="448" cy="414" rx="50" ry="56" fill="#ffffff"></ellipse>
+  <ellipse cx="442" cy="423" rx="33" ry="37" fill="url(#iris-q3)"></ellipse>
+  <circle cx="431" cy="404" r="10" fill="#ffffff"></circle>
+  <circle cx="461" cy="441" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q3)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q3)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#5a1a06"></path>
+  <g clip-path="url(#mouthClip-q3)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#dd7408" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q3)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q3)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q3)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q3)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q3)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q3)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.3"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#2e8b2a">Gut gemacht!</text>
+    <text x="392" y="910" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#5cbf36">Gut gemacht!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25 %</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Gut gemacht!</title>
+  <defs>
+    <radialGradient id="ball-q3" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb23d"></stop>
+      <stop offset="0.5" stop-color="#ff9112"></stop>
+      <stop offset="1" stop-color="#e46f00"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffae3f"></stop>
+      <stop offset="1" stop-color="#f58a12"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q3" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7a3d12"></stop>
+      <stop offset="0.6" stop-color="#3b1a07"></stop>
+      <stop offset="1" stop-color="#1a0902"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5d57" stop-opacity="0.75"></stop>
+      <stop offset="1" stop-color="#ff5d57" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q3">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q3)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q3)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.22" filter="url(#blur-q3)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b2f0a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 306 Q440 290 472 320"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q3)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge -->
+  <ellipse cx="448" cy="414" rx="50" ry="56" fill="#ffffff"></ellipse>
+  <ellipse cx="442" cy="423" rx="33" ry="37" fill="url(#iris-q3)"></ellipse>
+  <circle cx="431" cy="404" r="10" fill="#ffffff"></circle>
+  <circle cx="461" cy="441" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q3)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q3)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#5a1a06"></path>
+  <g clip-path="url(#mouthClip-q3)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#dd7408" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q3)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q3)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q3)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q3)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q3)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q3)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.3"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#2e8b2a">Gut gemacht!</text>
+    <text x="392" y="910" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#5cbf36">Gut gemacht!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Leider falsch!</strong></div>]]></text>
+    </hint>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Immer noch nicht richtig!</strong></div>]]></text>
+    </hint>
+  </question>
+
+  <question type="shortanswer">
+    <name>
+      <text>7.1-08#R261211205450004meinBwR-Berechnen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ein Akku lädt normalerweise 72 Minuten. Ein Schnellladegerät reduziert die Zeit um 25 %. Berechne die Ladezeit mit Schnellladegerät.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Rechenweg</strong></p>
+    <strong>Gegeben:</strong> G = 72 Minuten, p = 25 %<br>
+    <strong>Gesucht:</strong> Verminderter Grundwert G<sub>−</sub><br><br>
+    <strong>Dreisatz:</strong><br>
+    <table class="dreisatz">
+      <tr><td>72 Minuten</td><td>≙</td><td>100 %</td></tr>
+      <tr><td><strong>G<sub>−</sub> </strong></td><td>≙</td><td>75 %</td></tr>
+    </table>
+    <strong>Überkreuz:</strong> G<sub>−</sub> × 100 = 72 × 75<br>
+    G<sub>−</sub> = 72 × 75 ÷ 100 = <strong>54 Minuten</strong>
+  ]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>54</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Weiter so!</title>
+  <defs>
+    <radialGradient id="ball-q4" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#7accff"></stop>
+      <stop offset="0.5" stop-color="#3b9be8"></stop>
+      <stop offset="1" stop-color="#1f6fc2"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6cbcf5"></stop>
+      <stop offset="1" stop-color="#2f86d8"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q4" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#3a6ea8"></stop>
+      <stop offset="0.6" stop-color="#132a4d"></stop>
+      <stop offset="1" stop-color="#08142a"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q4" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff6b8a" stop-opacity="0.7"></stop>
+      <stop offset="1" stop-color="#ff6b8a" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q4" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q4" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q4">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q4)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q4)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.25" filter="url(#blur-q4)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#0f2f5a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 316 Q445 292 482 316"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q4)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge (zwinkernd) -->
+  <path d="M402 430 Q448 390 494 430" fill="none" stroke="#0f2f5a" stroke-width="11" stroke-linecap="round"></path>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q4)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q4)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#0f2a4d"></path>
+  <g clip-path="url(#mouthClip-q4)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#1b64b0" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q4)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q4)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q4)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q4)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q4)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q4)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#d96f00">Weiter so!</text>
+    <text x="392" y="910" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#ff9112">Weiter so!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>54 Minuten</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Weiter so!</title>
+  <defs>
+    <radialGradient id="ball-q4" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#7accff"></stop>
+      <stop offset="0.5" stop-color="#3b9be8"></stop>
+      <stop offset="1" stop-color="#1f6fc2"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6cbcf5"></stop>
+      <stop offset="1" stop-color="#2f86d8"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q4" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#3a6ea8"></stop>
+      <stop offset="0.6" stop-color="#132a4d"></stop>
+      <stop offset="1" stop-color="#08142a"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q4" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff6b8a" stop-opacity="0.7"></stop>
+      <stop offset="1" stop-color="#ff6b8a" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q4" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q4" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q4">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q4)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q4)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.25" filter="url(#blur-q4)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#0f2f5a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 316 Q445 292 482 316"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q4)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge (zwinkernd) -->
+  <path d="M402 430 Q448 390 494 430" fill="none" stroke="#0f2f5a" stroke-width="11" stroke-linecap="round"></path>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q4)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q4)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#0f2a4d"></path>
+  <g clip-path="url(#mouthClip-q4)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#1b64b0" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q4)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q4)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q4)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q4)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q4)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q4)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.35"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#d96f00">Weiter so!</text>
+    <text x="392" y="910" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#ff9112">Weiter so!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Leider falsch!</strong></div>]]></text>
+    </hint>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Immer noch nicht richtig!</strong></div>]]></text>
+    </hint>
+  </question>
+
+  <question type="shortanswer">
+    <name>
+      <text>7.1-08#R261211205450005meinBwR-Berechnen</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Ein Schulranzen kostet nach dem Schulanfangsrabatt (20 %) nur noch 80,00 €. Berechne den Originalpreis.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Rechenweg</strong></p>
+    <strong>Gegeben:</strong> G<sub>−</sub> = 80,00 €, p = 20 %<br>
+    <strong>Gesucht:</strong> Ursprünglicher Grundwert G (= 100 %)<br><br>
+    <strong>Dreisatz:</strong><br>
+    <table class="dreisatz">
+      <tr><td><strong>G </strong></td><td>≙</td><td>100 %</td></tr>
+      <tr><td>80,00 €</td><td>≙</td><td>80 %</td></tr>
+    </table>
+    <strong>Überkreuz:</strong> G × 80 = 80,00 × 100<br>
+    G = 80,00 × 100 ÷ 80 = <strong>100,00 €</strong>
+  ]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <usecase>0</usecase>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>100,00 €</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Gut gemacht!</title>
+  <defs>
+    <radialGradient id="ball-q5" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb23d"></stop>
+      <stop offset="0.5" stop-color="#ff9112"></stop>
+      <stop offset="1" stop-color="#e46f00"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffae3f"></stop>
+      <stop offset="1" stop-color="#f58a12"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q5" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7a3d12"></stop>
+      <stop offset="0.6" stop-color="#3b1a07"></stop>
+      <stop offset="1" stop-color="#1a0902"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q5" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5d57" stop-opacity="0.75"></stop>
+      <stop offset="1" stop-color="#ff5d57" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q5" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q5" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q5">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q5)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q5)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.22" filter="url(#blur-q5)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b2f0a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 306 Q440 290 472 320"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q5)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge -->
+  <ellipse cx="448" cy="414" rx="50" ry="56" fill="#ffffff"></ellipse>
+  <ellipse cx="442" cy="423" rx="33" ry="37" fill="url(#iris-q5)"></ellipse>
+  <circle cx="431" cy="404" r="10" fill="#ffffff"></circle>
+  <circle cx="461" cy="441" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q5)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q5)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#5a1a06"></path>
+  <g clip-path="url(#mouthClip-q5)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#dd7408" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q5)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q5)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q5)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q5)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q5)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q5)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.3"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#2e8b2a">Gut gemacht!</text>
+    <text x="392" y="910" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#5cbf36">Gut gemacht!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>100 €</text>
+      <feedback format="html">
+        <text><![CDATA[<div style="margin:8px 0;"><svg style="width: 250px; max-width: 100%; height: auto;" viewBox="30 205 724 770">
+  <title>Gut gemacht!</title>
+  <defs>
+    <radialGradient id="ball-q5" cx="38%" cy="28%" r="85%">
+      <stop offset="0" stop-color="#ffb23d"></stop>
+      <stop offset="0.5" stop-color="#ff9112"></stop>
+      <stop offset="1" stop-color="#e46f00"></stop>
+    </radialGradient>
+    <linearGradient id="skin-q5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffae3f"></stop>
+      <stop offset="1" stop-color="#f58a12"></stop>
+    </linearGradient>
+    <radialGradient id="iris-q5" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7a3d12"></stop>
+      <stop offset="0.6" stop-color="#3b1a07"></stop>
+      <stop offset="1" stop-color="#1a0902"></stop>
+    </radialGradient>
+    <radialGradient id="cheek-q5" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff5d57" stop-opacity="0.75"></stop>
+      <stop offset="1" stop-color="#ff5d57" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="shadow-q5" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.18"></stop>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="blur-q5" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"></feGaussianBlur>
+    </filter>
+    <clipPath id="mouthClip-q5">
+      <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z"></path>
+    </clipPath>
+  </defs>
+
+  <!-- Schatten unter dem Ball -->
+  <ellipse cx="350" cy="724" rx="225" ry="26" fill="url(#shadow-q5)"></ellipse>
+
+  <!-- Ball -->
+  <ellipse cx="348" cy="478" rx="242" ry="255" fill="url(#ball-q5)"></ellipse>
+  <ellipse cx="240" cy="290" rx="115" ry="62" transform="rotate(-28 240 290)" fill="#ffffff" opacity="0.22" filter="url(#blur-q5)"></ellipse>
+
+  <!-- Augenbrauen -->
+  <g fill="none" stroke="#6b2f0a" stroke-width="10" stroke-linecap="round">
+    <path d="M218 356 Q243 316 278 324"></path>
+    <path d="M410 306 Q440 290 472 320"></path>
+  </g>
+
+  <!-- Linkes Auge -->
+  <ellipse cx="268" cy="432" rx="52" ry="57" fill="#ffffff"></ellipse>
+  <ellipse cx="272" cy="441" rx="33" ry="37" fill="url(#iris-q5)"></ellipse>
+  <circle cx="261" cy="422" r="10" fill="#ffffff"></circle>
+  <circle cx="291" cy="459" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Rechtes Auge -->
+  <ellipse cx="448" cy="414" rx="50" ry="56" fill="#ffffff"></ellipse>
+  <ellipse cx="442" cy="423" rx="33" ry="37" fill="url(#iris-q5)"></ellipse>
+  <circle cx="431" cy="404" r="10" fill="#ffffff"></circle>
+  <circle cx="461" cy="441" r="5" fill="#ffffff" opacity="0.9"></circle>
+
+  <!-- Wangen -->
+  <ellipse cx="222" cy="505" rx="40" ry="28" fill="url(#cheek-q5)"></ellipse>
+  <ellipse cx="508" cy="468" rx="40" ry="28" fill="url(#cheek-q5)"></ellipse>
+
+  <!-- Mund -->
+  <path d="M300 496 Q366 530 434 486 Q430 560 366 572 Q306 562 300 496 Z" fill="#5a1a06"></path>
+  <g clip-path="url(#mouthClip-q5)">
+    <ellipse cx="368" cy="568" rx="52" ry="32" fill="#ff6b5a"></ellipse>
+  </g>
+
+  <!-- Hand mit Daumen hoch -->
+  <g stroke="#dd7408" stroke-width="3" stroke-linejoin="round">
+    <path d="M548 565 C550 535 585 518 618 518 L712 545 L712 600 C690 630 640 640 592 630 C562 624 546 600 548 565 Z" fill="url(#skin-q5)"></path>
+    <rect x="626" y="366" width="52" height="170" rx="26" fill="url(#skin-q5)"></rect>
+    <rect x="620" y="562" width="92" height="40" rx="20" fill="url(#skin-q5)"></rect>
+    <rect x="616" y="524" width="108" height="42" rx="21" fill="url(#skin-q5)"></rect>
+    <rect x="614" y="486" width="114" height="42" rx="21" fill="url(#skin-q5)"></rect>
+    <rect x="618" y="448" width="108" height="42" rx="21" fill="url(#skin-q5)"></rect>
+  </g>
+  <rect x="637" y="382" width="9" height="62" rx="4.5" fill="#ffffff" opacity="0.3"></rect>
+
+  <!-- Text: Schatten + Vordergrund -->
+  <g font-family="'Baloo 2','Nunito','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif" font-size="132" font-weight="900" text-anchor="middle">
+    <text x="392" y="920" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#2e8b2a">Gut gemacht!</text>
+    <text x="392" y="910" textLength="705" lengthAdjust="spacingAndGlyphs" fill="#5cbf36">Gut gemacht!</text>
+  </g>
+</svg></div>]]></text>
+      </feedback>
+    </answer>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Leider falsch!</strong></div>]]></text>
+    </hint>
+    <hint format="html">
+      <text><![CDATA[<div style="margin:4px 0;padding:8px 14px;border:1px solid #e0b4b4;background:#fdecea;border-radius:8px;color:#b03030;"><strong>❌ Immer noch nicht richtig!</strong></div>]]></text>
+    </hint>
+  </question>
+
+</quiz>
